@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" rx="40" fill="#e8f1fb"/>
+  <!-- laptop -->
+  <rect x="80" y="210" width="240" height="120" rx="10" fill="#1f3b63"/>
+  <rect x="94" y="222" width="212" height="96" rx="4" fill="#2f6fb5"/>
+  <path d="M60 330 h280 l-20 22 h-240 z" fill="#16304f"/>
+  <text x="200" y="262" font-family="Consolas, monospace" font-size="18" fill="#bfe0ff" text-anchor="middle">&lt;html&gt;</text>
+  <text x="200" y="292" font-family="Consolas, monospace" font-size="18" fill="#bfe0ff" text-anchor="middle">&lt;/html&gt;</text>
+  <!-- shield -->
+  <path d="M200 40 L285 72 V140 C285 190 248 222 200 240 C152 222 115 190 115 140 V72 Z" fill="#2f6fb5" stroke="#1f3b63" stroke-width="8"/>
+  <!-- lock -->
+  <path d="M178 128 v-16 a22 22 0 0 1 44 0 v16" fill="none" stroke="#ffffff" stroke-width="9"/>
+  <rect x="168" y="126" width="64" height="52" rx="8" fill="#ffffff"/>
+  <circle cx="200" cy="148" r="7" fill="#1f3b63"/>
+  <rect x="197" y="150" width="6" height="16" rx="2" fill="#1f3b63"/>
+</svg>
